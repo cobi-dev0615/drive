@@ -16,16 +16,6 @@
 
 package com.pileproject.drive.setting;
 
-import com.pileproject.drive.setting.machine.DeviceSelectFragment;
-import com.pileproject.drive.setting.machine.NxtPortConnectionFragment;
-import com.pileproject.drive.setting.machine.NxtThresholdFragment;
-
 public class NxtSettingActivity extends SettingActivity {
 
-    @Override
-    protected boolean isValidFragment(String fragmentName) {
-        return DeviceSelectFragment.class.getName().equals(fragmentName) ||
-                NxtPortConnectionFragment.class.getName().equals(fragmentName) ||
-                NxtThresholdFragment.class.getName().equals(fragmentName);
-    }
 }
